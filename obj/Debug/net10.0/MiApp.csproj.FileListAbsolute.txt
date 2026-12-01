@@ -12,3 +12,4 @@ C:\Users\juann\OneDrive\Documentos\MiApp\MiApp\obj\Debug\net10.0\refint\MiApp.dl
 C:\Users\juann\OneDrive\Documentos\MiApp\MiApp\obj\Debug\net10.0\MiApp.pdb
 C:\Users\juann\OneDrive\Documentos\MiApp\MiApp\obj\Debug\net10.0\MiApp.genruntimeconfig.cache
 C:\Users\juann\OneDrive\Documentos\MiApp\MiApp\obj\Debug\net10.0\ref\MiApp.dll
+C:\Users\juann\OneDrive\Documentos\MiApp\MiApp\obj\Debug\net10.0\MiApp.sourcelink.json
